@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services Of S.U</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .menu-toggle{
+            display: none;
+            cursor: pointer;
+            color: white;
+            font-size: 30px;
+            margin-right: 10px;
+        }
+        @media (max-width:728px) {
+            .menu-toggle{
+                display: block;
+            }
+            nav ul{
+                display: block;
+                position: absolute;
+            }
+            nav ul.appear{
+                max-height: 400px;
+                opacity: 1;
+                margin-top: -13px;
+            }
+        }
+    </style>
+    
+</head>
+<body>
+    <nav>
+            <img src="IMAGE/s.u_clinic_logo-removebg-preview.png" alt="my logo" width="7%">
+            <div class="menu-toggle">☰</div>
+            <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="about.html">ABOUT</a></li>
+                <li><a href="services.html">SERVICES</a></li>
+                <li><a href="doctors.html">DOCTORS</a></li>
+                <li><a href="appointment.html">APPOINTEMENT</a></li>
+                <li><a href="contact.html">CONTACT</a></li>
+            </ul>
+        </nav>
+    
+    <section class="sev">
+        <h2>Our Services</h2>
+        <div class="grid">
+         <div class="sevcard" ><i class="fa-solid fa-stethoscope"></i> General Check up</div>
+         <div class="sevcard"><i class="fa-solid fa-bone"></i> Pediatric</div>
+         <div class="sevcard"><i class="fa-solid fa-person-breastfeeding"></i> Antenatal care</div>
+         <div class="sevcard"><i class="fa-solid fa-truck-medical"></i> Emergency</div>
+         </div>
+    </section>
+    
+    <script src="toggle.js"></script>
+</body>
+
+</html>
+

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About S.U</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .abt{
+    background-image: url(s.u\ background2.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    text-align: center;
+    height: 100vh;
+    margin-top: 0;
+    }
+    footer{
+        margin-top: 0px;
+    }
+    .menu-toggle{
+        display: none;
+        cursor: pointer;
+        font-size: 30px;
+        margin-right: 10px;
+    }
+    @media (max-width:728px) {
+        .menu-toggle{
+            display: block;
+        }
+        nav ul.appear{
+            opacity: 1;
+            max-height: 400px;
+            margin-top: -15px;
+        }
+    }
+    </style>
+</head>
+<body>
+    <nav>
+            <img src="IMAGE/s.u_clinic_logo-removebg-preview.png" alt="my logo" width="7%">
+            <div class="menu-toggle">☰</div>
+            <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="about.html">ABOUT</a></li>
+                <li><a href="services.html">SERVICES</a></li>
+                <li><a href="doctors.html">DOCTORS</a></li>
+                <li><a href="appointment.html">APPOINTEMENT</a></li>
+                <li><a href="contact.html">CONTACT</a></li>
+            </ul>
+        </nav>
+        <section class="abt">
+        <h2 >ABOUT US</h2>
+        <pre class="about-paragraph">We are S.U Clinic And Maternity we provide</pre>
+        <pre class="about-paragraph">top-notch healthcare with modern facilities</pre>
+        <pre class="about-paragraph">and experienced doctors who care for your well-being.</pre>
+    </section>
+<footer>
+        <p>2025 All right reserved.</p>
+        <div class="social">
+            <a href="#">facebook</a>
+            <a href="#">twitter</a>
+            <a href="#">instagram</a>
+            <a href="#">github</a>
+        </div>
+    </footer>
+
+    <script src="toggle.js"></script>
+</body>
+
+</html>
+
